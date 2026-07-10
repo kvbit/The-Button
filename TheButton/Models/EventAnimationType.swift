@@ -1,0 +1,66 @@
+import Foundation
+
+/// Visual animation identifiers mapped to effect renderers.
+enum EventAnimationType: String, Codable, CaseIterable {
+    case none
+    case confetti
+    case screenShake
+    case buttonRunAway
+    case buttonDisappear
+    case flipUpsideDown
+    case gravityChange
+    case duckWalk
+    case rubberDuckFlood
+    case fakeUpdate
+    case fakeLoading
+    case fakeBlueScreen
+    case fireworks
+    case meteorShower
+    case emojiRain
+    case ghostAppear
+    case alienLand
+    case toiletPaperFall
+    case danceParty
+    case floatingCats
+    case pixelExplosion
+    case buttonColorChange
+    case buttonLaugh
+    case fakeFreeze
+    case fakeError
+    case sparkleBurst
+    case portalOpen
+    case treasureChest
+    case coinShower
+    case rickrollSurprise
+    case nothingWon
+    case secretPulse
+    case bossEntrance
+    case legendaryBurst
+    case chaosMode
+    case miniGameLaunch
+    case achievementPop
+    case fortuneReveal
+    case prankCall
+    case luckySpin
+    case mysteryBox
+    case developerMessage
+    case hiddenCollectible
+    case glowPulse
+    case bounceScale
+    case rotationSpin
+    case blurFlash
+    case fadeTransition
+    case springPop
+    case memeFlash
+    case crownDrop
+    case pixelGlitch
+    case rainbowWave
+    case vortexSuck
+    case buttonMultiply
+    case screenCrack
+    case hologram
+    case timeWarp
+    case dimensionShift
+    case quantumFlicker
+    case cosmicRipple
+}
